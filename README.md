@@ -92,7 +92,7 @@ User can save/share or ask again
 
 🛠️ Installation & Setup
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/riyamalhotraa/AI-POWERED-VOICE-FIRST-CONVERSATIONAL-SYSTEM.git
 cd your-repo-name
 2️⃣ Install Dependencies
 npm install
