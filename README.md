@@ -105,10 +105,12 @@ npm start
  ┣ 📂 database
  ┣ 📜 README.md
  ┗ 📜 package.json
+
+ 
 👥 Team Members
 Riya Malhotra
-
 Vibhanshu Sharma
+Riyanshu Kumar
 
 📜 License
 This project is developed for hackathon/demo purposes.
